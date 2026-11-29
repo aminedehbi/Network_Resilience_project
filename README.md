@@ -5,7 +5,7 @@ With HAPROXY, HSRP, PAGP.
 Ce dossier contient la documentation technique complète et les configurations validées d'une infrastructure réseau redondante déployée sous *GNS3*, combinant agrégation de liens, redondance de passerelle par défaut, routage inter-réseaux et répartition de charge HTTP.
 
 ## 📄 Documentation incluse
-* *[Documentation_Architecture_HAProxy_HSRP_PAgP-v3.docx](./Documentation_Architecture_HAProxy_HSRP_PAgP-v3.docx)* : Guide complet incluant la matrice de câblage, les commandes Cisco IOS (switches et routeurs), les fichiers de configuration Linux (Netplan, /etc/network/interfaces, /etc/haproxy/haproxy.cfg) et le plan de tests de résilience.
+* *[Documentation_Architecture_HAProxy_HSRP_PAgP-v3.docx](./Documentation_Architecture_HAProxy_HSRP_PAgP-v3.pdf)* : Guide complet incluant la matrice de câblage, les commandes Cisco IOS (switches et routeurs), les fichiers de configuration Linux (Netplan, /etc/network/interfaces, /etc/haproxy/haproxy.cfg) et le plan de tests de résilience.
 
 ## 🏗️ Aperçu de l'architecture
 
